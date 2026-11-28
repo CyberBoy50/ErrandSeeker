@@ -1,0 +1,5 @@
+id,client,email,amount,currency,due_date,status,description
+INV-001,Acme Studio,accounts@acme.example,450.00,USD,2026-11-20,unpaid,Website redesign — deposit
+INV-002,BakeShak,hello@bakeshak.example,120.00,USD,2026-11-30,unpaid,Logo refresh
+INV-003,Nayab's Baker,orders@nayab.example,85.50,USD,2026-12-05,unpaid,Menu page update
+INV-004,Saba Salon,saba@example.com,200.00,USD,2026-10-15,paid,Booking page — paid in full

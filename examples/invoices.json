@@ -1,0 +1,1 @@
+[{"amount":450.0,"client":"Acme Studio","currency":"USD","description":"Website redesign — deposit","due_date":"2026-11-20","email":"accounts@acme.example","id":"INV-101","status":"unpaid"},{"amount":120.0,"client":"BakeShak","currency":"USD","description":"Logo refresh","due_date":"2026-12-10","email":"hello@bakeshak.example","id":"INV-102","status":"unpaid"}]

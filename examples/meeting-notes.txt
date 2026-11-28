@@ -1,0 +1,10 @@
+Project kickoff — Q4 website redesign
+Date: 2026-12-02
+Attendees: Ayesha Khan, Bilal Ahmed <bilal@example.com>, Sara Malik
+Agenda: budget approval, timeline, homepage design
+- Confirm the budget for the redesign
+- Agree the launch date
+- Review the homepage mockup
+
+Background: The client asked for a faster homepage and a clearer services
+section. The last call ended with the mockup still unapproved.
